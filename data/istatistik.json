@@ -19691,7 +19691,7 @@
   "surum": 2,
   "lig_mac": 20,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:18+00:00"
+  "guncelleme": "2026-11-30T05:31:30+00:00"
  },
  "8708": {
   "ad": "FK Akhmat",
@@ -29465,7 +29465,7 @@
   "surum": 2,
   "lig_mac": 19,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:29+00:00"
+  "guncelleme": "2026-11-30T05:31:34+00:00"
  },
  "7774": {
   "ad": "Eintracht Trier",
@@ -43065,7 +43065,7 @@
   "surum": 2,
   "lig_mac": 15,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:32:00+00:00"
+  "guncelleme": "2026-11-30T05:31:21+00:00"
  },
  "1286895": {
   "ad": "Wieczysta Kraków",
@@ -43881,7 +43881,7 @@
   "surum": 2,
   "lig_mac": 15,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:59+00:00"
+  "guncelleme": "2026-11-30T05:31:20+00:00"
  },
  "89466": {
   "ad": "Motor Lublin",
@@ -45241,7 +45241,7 @@
   "surum": 2,
   "lig_mac": 15,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:32:05+00:00"
+  "guncelleme": "2026-11-30T05:31:22+00:00"
  },
  "585593": {
   "ad": "Pogoń Grodzisk Mazowiecki",
@@ -46057,7 +46057,7 @@
   "surum": 2,
   "lig_mac": 15,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:32:05+00:00"
+  "guncelleme": "2026-11-30T05:31:21+00:00"
  },
  "8322": {
   "ad": "Arka Gdynia",
@@ -74620,7 +74620,7 @@
   "surum": 2,
   "lig_mac": 17,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:33:37+00:00"
+  "guncelleme": "2026-11-30T05:31:25+00:00"
  },
  "113053": {
   "ad": "Universidad Católica",
@@ -75028,7 +75028,7 @@
   "surum": 2,
   "lig_mac": 17,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:33:38+00:00"
+  "guncelleme": "2026-11-30T05:31:26+00:00"
  },
  "194754": {
   "ad": "Guayaquil City",
@@ -106364,7 +106364,7 @@
   "surum": 2,
   "lig_mac": 17,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:22+00:00"
+  "guncelleme": "2026-11-30T05:31:18+00:00"
  },
  "568569": {
   "ad": "FK IMT Beograd",
@@ -118740,7 +118740,7 @@
   "surum": 2,
   "lig_mac": 15,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:33:24+00:00"
+  "guncelleme": "2026-11-30T05:31:24+00:00"
  },
  "7854": {
   "ad": "Leganés",
@@ -143228,6 +143228,15 @@
   "maclar": [
    {
     "at": 1,
+    "ye": 0,
+    "ev": false,
+    "t": "2026-11-25",
+    "rakip": "316432",
+    "fotmob_mac_id": 5165414,
+    "lig": "Erovnuli Liga"
+   },
+   {
+    "at": 1,
     "ye": 1,
     "ev": false,
     "t": "2026-11-20",
@@ -143324,24 +143333,15 @@
     "rakip": "316427",
     "fotmob_mac_id": 5165354,
     "lig": "Erovnuli Liga"
-   },
-   {
-    "at": 2,
-    "ye": 2,
-    "ev": false,
-    "t": "2026-08-22",
-    "rakip": "2217",
-    "fotmob_mac_id": 5165347,
-    "lig": "Erovnuli Liga"
    }
   ],
-  "gol_at": 1.6666666666666667,
-  "gol_ye": 1.8333333333333333,
+  "gol_at": 1.5833333333333333,
+  "gol_ye": 1.6666666666666667,
   "ic_at": 1.2,
   "ic_ye": 1.4,
   "ic_n": 5,
-  "dis_at": 2.0,
-  "dis_ye": 2.142857142857143,
+  "dis_at": 1.8571428571428572,
+  "dis_ye": 1.8571428571428572,
   "dis_n": 7,
   "korner": null,
   "korner_n": 0,
@@ -143354,9 +143354,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 33,
+  "lig_mac": 36,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-25T05:31:08+00:00"
+  "guncelleme": "2026-11-30T05:31:23+00:00"
  },
  "673053": {
   "ad": "Harju Jalgpallikool",
@@ -144036,7 +144036,7 @@
   "surum": 2,
   "lig_mac": 15,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:33:57+00:00"
+  "guncelleme": "2026-11-30T05:31:26+00:00"
  },
  "10145": {
   "ad": "Spartak Varna",
@@ -148932,7 +148932,7 @@
   "surum": 2,
   "lig_mac": 17,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:33:57+00:00"
+  "guncelleme": "2026-11-30T05:31:26+00:00"
  },
  "944215": {
   "ad": "CSKA 1948",
@@ -152876,7 +152876,7 @@
   "surum": 2,
   "lig_mac": 14,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:52+00:00"
+  "guncelleme": "2026-11-30T05:31:19+00:00"
  },
  "355345": {
   "ad": "Aqvital FC Csákvár",
@@ -153284,7 +153284,7 @@
   "surum": 2,
   "lig_mac": 14,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:52+00:00"
+  "guncelleme": "2026-11-30T05:31:19+00:00"
  },
  "4041": {
   "ad": "Szentlőrinc",
@@ -167781,7 +167781,7 @@
   "surum": 2,
   "lig_mac": 19,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:06+00:00"
+  "guncelleme": "2026-11-30T05:31:16+00:00"
  },
  "8127": {
   "ad": "Mjällby",
@@ -168461,7 +168461,7 @@
   "surum": 2,
   "lig_mac": 20,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:05+00:00"
+  "guncelleme": "2026-11-30T05:31:15+00:00"
  },
  "196079": {
   "ad": "FC Rotor Volgograd",
@@ -179468,7 +179468,7 @@
   "surum": 2,
   "lig_mac": 15,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:33:25+00:00"
+  "guncelleme": "2026-11-30T05:31:25+00:00"
  },
  "494050": {
   "ad": "FC Andorra",
@@ -190682,6 +190682,24 @@
   "mac": 12,
   "maclar": [
    {
+    "at": 2,
+    "ye": 3,
+    "ev": true,
+    "t": "2026-11-20",
+    "rakip": "316427",
+    "fotmob_mac_id": 5165403,
+    "lig": "Erovnuli Liga"
+   },
+   {
+    "at": 2,
+    "ye": 2,
+    "ev": true,
+    "t": "2026-11-15",
+    "rakip": "480291",
+    "fotmob_mac_id": 5165415,
+    "lig": "Erovnuli Liga"
+   },
+   {
     "at": 3,
     "ye": 2,
     "ev": true,
@@ -190770,34 +190788,16 @@
     "rakip": "6193",
     "fotmob_mac_id": 5165353,
     "lig": "Erovnuli Liga"
-   },
-   {
-    "at": 3,
-    "ye": 4,
-    "ev": true,
-    "t": "2026-08-22",
-    "rakip": "316432",
-    "fotmob_mac_id": 5165351,
-    "lig": "Erovnuli Liga"
-   },
-   {
-    "at": 1,
-    "ye": 1,
-    "ev": false,
-    "t": "2026-08-17",
-    "rakip": "154186",
-    "fotmob_mac_id": 5165344,
-    "lig": "Erovnuli Liga"
    }
   ],
   "gol_at": 1.25,
   "gol_ye": 2.0,
-  "ic_at": 1.8333333333333333,
-  "ic_ye": 2.3333333333333335,
-  "ic_n": 6,
-  "dis_at": 0.6666666666666666,
-  "dis_ye": 1.6666666666666667,
-  "dis_n": 6,
+  "ic_at": 1.7142857142857142,
+  "ic_ye": 2.142857142857143,
+  "ic_n": 7,
+  "dis_at": 0.6,
+  "dis_ye": 1.8,
+  "dis_n": 5,
   "korner": null,
   "korner_n": 0,
   "sari": null,
@@ -190809,9 +190809,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 32,
+  "lig_mac": 34,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-15T05:34:18+00:00"
+  "guncelleme": "2026-11-30T05:31:22+00:00"
  },
  "316432": {
   "ad": "FC Samgurali Tskhaltubo",
@@ -200831,7 +200831,7 @@
   "surum": 2,
   "lig_mac": 20,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:17+00:00"
+  "guncelleme": "2026-11-30T05:31:30+00:00"
  },
  "49705": {
   "ad": "Tekstilshchik",
@@ -202463,7 +202463,7 @@
   "surum": 2,
   "lig_mac": 19,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:29+00:00"
+  "guncelleme": "2026-11-30T05:31:34+00:00"
  },
  "6043": {
   "ad": "Racing",
@@ -251283,7 +251283,7 @@
   "surum": 2,
   "lig_mac": 9,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:04+00:00"
+  "guncelleme": "2026-11-30T05:31:13+00:00"
  },
  "1531341": {
   "ad": "ES Ben Aknoun",
@@ -269922,7 +269922,7 @@
   "surum": 2,
   "lig_mac": 13,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:30+00:00"
+  "guncelleme": "2026-11-30T05:31:18+00:00"
  },
  "1395678": {
   "ad": "Epitsentr Kamianets-Podilskyi",
@@ -285055,7 +285055,7 @@
   "surum": 2,
   "lig_mac": 11,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:30+00:00"
+  "guncelleme": "2026-11-30T05:31:18+00:00"
  },
  "162196": {
   "ad": "Roasso Kumamoto",
@@ -303713,6 +303713,33 @@
   "mac": 12,
   "maclar": [
    {
+    "at": 1,
+    "ye": 2,
+    "ev": true,
+    "t": "2026-11-24",
+    "rakip": "7755",
+    "fotmob_mac_id": 5165413,
+    "lig": "Erovnuli Liga"
+   },
+   {
+    "at": 2,
+    "ye": 3,
+    "ev": true,
+    "t": "2026-11-20",
+    "rakip": "2217",
+    "fotmob_mac_id": 5165405,
+    "lig": "Erovnuli Liga"
+   },
+   {
+    "at": 0,
+    "ye": 1,
+    "ev": false,
+    "t": "2026-11-09",
+    "rakip": "480291",
+    "fotmob_mac_id": 5165397,
+    "lig": "Erovnuli Liga"
+   },
+   {
     "at": 2,
     "ye": 2,
     "ev": true,
@@ -303792,43 +303819,16 @@
     "rakip": "480291",
     "fotmob_mac_id": 5165355,
     "lig": "Erovnuli Liga"
-   },
-   {
-    "at": 0,
-    "ye": 3,
-    "ev": false,
-    "t": "2026-08-22",
-    "rakip": "321780",
-    "fotmob_mac_id": 5165348,
-    "lig": "Erovnuli Liga"
-   },
-   {
-    "at": 1,
-    "ye": 1,
-    "ev": true,
-    "t": "2026-08-17",
-    "rakip": "1328532",
-    "fotmob_mac_id": 5165344,
-    "lig": "Erovnuli Liga"
-   },
-   {
-    "at": 2,
-    "ye": 2,
-    "ev": false,
-    "t": "2026-08-08",
-    "rakip": "6193",
-    "fotmob_mac_id": 5165340,
-    "lig": "Erovnuli Liga"
    }
   ],
   "gol_at": 0.8333333333333334,
   "gol_ye": 1.75,
-  "ic_at": 1.3333333333333333,
-  "ic_ye": 1.3333333333333333,
-  "ic_n": 6,
-  "dis_at": 0.3333333333333333,
-  "dis_ye": 2.1666666666666665,
-  "dis_n": 6,
+  "ic_at": 1.4285714285714286,
+  "ic_ye": 1.7142857142857142,
+  "ic_n": 7,
+  "dis_at": 0.0,
+  "dis_ye": 1.8,
+  "dis_n": 5,
   "korner": null,
   "korner_n": 0,
   "sari": null,
@@ -303840,9 +303840,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 35,
+  "lig_mac": 36,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-09T05:31:19+00:00"
+  "guncelleme": "2026-11-30T05:31:23+00:00"
  },
  "178837": {
   "ad": "Al-Salibikhaet",
@@ -305003,7 +305003,7 @@
   "surum": 2,
   "lig_mac": 14,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:21+00:00"
+  "guncelleme": "2026-11-30T05:31:32+00:00"
  },
  "1822814": {
   "ad": "Sporting Liesti",
@@ -309792,7 +309792,7 @@
   "surum": 2,
   "lig_mac": 10,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:03+00:00"
+  "guncelleme": "2026-11-30T05:31:13+00:00"
  },
  "101628": {
   "ad": "USM Alger",
@@ -310137,7 +310137,7 @@
   "surum": 2,
   "lig_mac": 10,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:04+00:00"
+  "guncelleme": "2026-11-30T05:31:14+00:00"
  },
  "101629": {
   "ad": "ASO Chlef",
@@ -310255,7 +310255,7 @@
   "surum": 2,
   "lig_mac": 10,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:05+00:00"
+  "guncelleme": "2026-11-30T05:31:15+00:00"
  },
  "101633": {
   "ad": "CR Bélouizdad",
@@ -315881,7 +315881,7 @@
   "surum": 2,
   "lig_mac": 16,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:21+00:00"
+  "guncelleme": "2026-11-30T05:31:17+00:00"
  },
  "1524586": {
   "ad": "TRA United",
@@ -333933,6 +333933,15 @@
   "mac": 12,
   "maclar": [
    {
+    "at": 2,
+    "ye": 1,
+    "ev": true,
+    "t": "2026-11-25",
+    "rakip": "316427",
+    "fotmob_mac_id": 5165416,
+    "lig": "Erovnuli Liga"
+   },
+   {
     "at": 1,
     "ye": 2,
     "ev": false,
@@ -334030,21 +334039,12 @@
     "rakip": "316432",
     "fotmob_mac_id": 5165352,
     "lig": "Erovnuli Liga"
-   },
-   {
-    "at": 3,
-    "ye": 0,
-    "ev": true,
-    "t": "2026-08-22",
-    "rakip": "154186",
-    "fotmob_mac_id": 5165348,
-    "lig": "Erovnuli Liga"
    }
   ],
-  "gol_at": 1.25,
-  "gol_ye": 1.0,
-  "ic_at": 1.3333333333333333,
-  "ic_ye": 1.0,
+  "gol_at": 1.1666666666666667,
+  "gol_ye": 1.0833333333333333,
+  "ic_at": 1.1666666666666667,
+  "ic_ye": 1.1666666666666667,
   "ic_n": 6,
   "dis_at": 1.1666666666666667,
   "dis_ye": 1.0,
@@ -334060,9 +334060,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 33,
+  "lig_mac": 34,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-25T05:31:11+00:00"
+  "guncelleme": "2026-11-30T05:31:22+00:00"
  },
  "102153": {
   "ad": "Nasaf Qarshi",
@@ -336386,7 +336386,7 @@
   "surum": 2,
   "lig_mac": 10,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:05+00:00"
+  "guncelleme": "2026-11-30T05:31:14+00:00"
  },
  "394213": {
   "ad": "Barcelona U19",
@@ -337003,7 +337003,7 @@
   "surum": 2,
   "lig_mac": 16,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:33:23+00:00"
+  "guncelleme": "2026-11-30T05:31:23+00:00"
  },
  "187983": {
   "ad": "Otrant",
@@ -337411,7 +337411,7 @@
   "surum": 2,
   "lig_mac": 16,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:33:24+00:00"
+  "guncelleme": "2026-11-30T05:31:24+00:00"
  },
  "102151": {
   "ad": "Andijon",
@@ -339099,7 +339099,7 @@
   "surum": 2,
   "lig_mac": 14,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:21+00:00"
+  "guncelleme": "2026-11-30T05:31:31+00:00"
  },
  "1795466": {
   "ad": "CSM Olimpia Satu Mare",
@@ -339507,7 +339507,7 @@
   "surum": 2,
   "lig_mac": 14,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:21+00:00"
+  "guncelleme": "2026-11-30T05:31:32+00:00"
  },
  "188199": {
   "ad": "Râmnicu Vâlcea",
@@ -339643,7 +339643,7 @@
   "surum": 2,
   "lig_mac": 14,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:22+00:00"
+  "guncelleme": "2026-11-30T05:31:32+00:00"
  },
  "1387005": {
   "ad": "CSC Dumbrăvița",
@@ -349974,7 +349974,7 @@
   "surum": 2,
   "lig_mac": 17,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:03+00:00"
+  "guncelleme": "2026-11-30T05:31:12+00:00"
  },
  "4488": {
   "ad": "Pirin Blagoevgrad",
@@ -387042,7 +387042,7 @@
   "surum": 2,
   "lig_mac": 17,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:03+00:00"
+  "guncelleme": "2026-11-30T05:31:12+00:00"
  },
  "282373": {
   "ad": "Whitehawk",
@@ -390482,6 +390482,42 @@
     "at": 0,
     "ye": 0,
     "ev": false,
+    "t": "2026-11-23",
+    "rakip": "101622",
+    "fotmob_mac_id": 6533910,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 0,
+    "ye": 1,
+    "ev": true,
+    "t": "2026-11-16",
+    "rakip": "1528916",
+    "fotmob_mac_id": 6533903,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 1,
+    "ye": 4,
+    "ev": false,
+    "t": "2026-11-08",
+    "rakip": "1693132",
+    "fotmob_mac_id": 6293260,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 0,
+    "ye": 0,
+    "ev": true,
+    "t": "2026-11-02",
+    "rakip": "101615",
+    "fotmob_mac_id": 6293254,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 0,
+    "ye": 0,
+    "ev": false,
     "t": "2026-10-27",
     "rakip": "582273",
     "fotmob_mac_id": 6293249,
@@ -390549,51 +390585,15 @@
     "rakip": "775750",
     "fotmob_mac_id": 5856891,
     "lig": "Azadegan League"
-   },
-   {
-    "at": 0,
-    "ye": 3,
-    "ev": false,
-    "t": "2026-07-11",
-    "rakip": "1675873",
-    "fotmob_mac_id": 5856886,
-    "lig": "Azadegan League"
-   },
-   {
-    "at": 0,
-    "ye": 2,
-    "ev": true,
-    "t": "2026-07-03",
-    "rakip": "1693132",
-    "fotmob_mac_id": 5856875,
-    "lig": "Azadegan League"
-   },
-   {
-    "at": 0,
-    "ye": 2,
-    "ev": false,
-    "t": "2026-06-27",
-    "rakip": "1431260",
-    "fotmob_mac_id": 5774387,
-    "lig": "Azadegan League"
-   },
-   {
-    "at": 0,
-    "ye": 1,
-    "ev": true,
-    "t": "2026-06-21",
-    "rakip": "955322",
-    "fotmob_mac_id": 5774218,
-    "lig": "Azadegan League"
    }
   ],
-  "gol_at": 0.5833333333333334,
-  "gol_ye": 1.3333333333333333,
+  "gol_at": 0.6666666666666666,
+  "gol_ye": 1.0833333333333333,
   "ic_at": 0.6666666666666666,
-  "ic_ye": 1.3333333333333333,
+  "ic_ye": 1.0,
   "ic_n": 6,
-  "dis_at": 0.5,
-  "dis_ye": 1.3333333333333333,
+  "dis_at": 0.6666666666666666,
+  "dis_ye": 1.1666666666666667,
   "dis_n": 6,
   "korner": null,
   "korner_n": 0,
@@ -390606,9 +390606,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 31,
+  "lig_mac": 33,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-01T11:54:47+00:00"
+  "guncelleme": "2026-11-30T05:31:29+00:00"
  },
  "490775": {
   "ad": "Naft Gachsaran",
@@ -391552,7 +391552,7 @@
   "surum": 2,
   "lig_mac": 10,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:31:04+00:00"
+  "guncelleme": "2026-11-30T05:31:14+00:00"
  },
  "1459888": {
   "ad": "USA U20 (W)",
@@ -399565,6 +399565,24 @@
     "at": 0,
     "ye": 0,
     "ev": true,
+    "t": "2026-11-23",
+    "rakip": "1675873",
+    "fotmob_mac_id": 6533912,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 1,
+    "ye": 0,
+    "ev": false,
+    "t": "2026-11-16",
+    "rakip": "1431260",
+    "fotmob_mac_id": 6533902,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 0,
+    "ye": 0,
+    "ev": true,
     "t": "2026-11-09",
     "rakip": "955322",
     "fotmob_mac_id": 6293265,
@@ -399650,32 +399668,14 @@
     "rakip": "1675873",
     "fotmob_mac_id": 5856898,
     "lig": "Azadegan League"
-   },
-   {
-    "at": 2,
-    "ye": 0,
-    "ev": false,
-    "t": "2026-07-11",
-    "rakip": "958608",
-    "fotmob_mac_id": 5856887,
-    "lig": "Azadegan League"
-   },
-   {
-    "at": 1,
-    "ye": 0,
-    "ev": true,
-    "t": "2026-07-02",
-    "rakip": "1320146",
-    "fotmob_mac_id": 5856874,
-    "lig": "Azadegan League"
    }
   ],
-  "gol_at": 0.8333333333333334,
+  "gol_at": 0.6666666666666666,
   "gol_ye": 0.5,
-  "ic_at": 0.8571428571428571,
+  "ic_at": 0.7142857142857143,
   "ic_ye": 0.42857142857142855,
   "ic_n": 7,
-  "dis_at": 0.8,
+  "dis_at": 0.6,
   "dis_ye": 0.6,
   "dis_n": 5,
   "korner": null,
@@ -399689,9 +399689,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 31,
+  "lig_mac": 32,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-15T12:50:17+00:00"
+  "guncelleme": "2026-11-30T05:31:28+00:00"
  },
  "608810": {
   "ad": "Kuwait U23",
@@ -402308,7 +402308,7 @@
   "surum": 2,
   "lig_mac": 29,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:26+00:00"
+  "guncelleme": "2026-11-30T05:31:33+00:00"
  },
  "162904": {
   "ad": "Deportes Iquique",
@@ -420019,6 +420019,15 @@
   "mac": 12,
   "maclar": [
    {
+    "at": 3,
+    "ye": 2,
+    "ev": true,
+    "t": "2026-11-25",
+    "rakip": "582508",
+    "fotmob_mac_id": 1000018631,
+    "lig": "Second Division"
+   },
+   {
     "at": 1,
     "ye": 0,
     "ev": true,
@@ -420116,25 +420125,16 @@
     "rakip": "1803046",
     "fotmob_mac_id": 1000005751,
     "lig": "Second Division"
-   },
-   {
-    "at": 0,
-    "ye": 2,
-    "ev": false,
-    "t": "2026-03-24",
-    "rakip": "101903",
-    "fotmob_mac_id": 1000007374,
-    "lig": "QSL Cup"
    }
   ],
-  "gol_at": 1.0833333333333333,
+  "gol_at": 1.3333333333333333,
   "gol_ye": 1.8333333333333333,
-  "ic_at": 1.0,
-  "ic_ye": 2.2,
-  "ic_n": 5,
-  "dis_at": 1.1428571428571428,
-  "dis_ye": 1.5714285714285714,
-  "dis_n": 7,
+  "ic_at": 1.3333333333333333,
+  "ic_ye": 2.1666666666666665,
+  "ic_n": 6,
+  "dis_at": 1.3333333333333333,
+  "dis_ye": 1.5,
+  "dis_n": 6,
   "korner": null,
   "korner_n": 0,
   "sari": null,
@@ -420146,9 +420146,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 14,
+  "lig_mac": 15,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-25T15:47:07+00:00"
+  "guncelleme": "2026-11-30T05:31:27+00:00"
  },
  "49687": {
   "ad": "Luqueño",
@@ -420992,7 +420992,7 @@
   "surum": 2,
   "lig_mac": 29,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-29T05:35:26+00:00"
+  "guncelleme": "2026-11-30T05:31:34+00:00"
  },
  "8258": {
   "ad": "Colombia",
@@ -434777,6 +434777,15 @@
   "mac": 12,
   "maclar": [
    {
+    "at": 1,
+    "ye": 1,
+    "ev": true,
+    "t": "2026-11-23",
+    "rakip": "490775",
+    "fotmob_mac_id": 6533914,
+    "lig": "Azadegan League"
+   },
+   {
     "at": 2,
     "ye": 3,
     "ev": false,
@@ -434874,25 +434883,16 @@
     "rakip": "955322",
     "fotmob_mac_id": 5856899,
     "lig": "Azadegan League"
-   },
-   {
-    "at": 1,
-    "ye": 1,
-    "ev": false,
-    "t": "2026-07-11",
-    "rakip": "1431260",
-    "fotmob_mac_id": 5856882,
-    "lig": "Azadegan League"
    }
   ],
   "gol_at": 1.1666666666666667,
   "gol_ye": 0.6666666666666666,
-  "ic_at": 1.6,
-  "ic_ye": 0.4,
-  "ic_n": 5,
-  "dis_at": 0.8571428571428571,
-  "dis_ye": 0.8571428571428571,
-  "dis_n": 7,
+  "ic_at": 1.5,
+  "ic_ye": 0.5,
+  "ic_n": 6,
+  "dis_at": 0.8333333333333334,
+  "dis_ye": 0.8333333333333334,
+  "dis_n": 6,
   "korner": null,
   "korner_n": 0,
   "sari": null,
@@ -434904,9 +434904,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 32,
+  "lig_mac": 33,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-22T13:28:01+00:00"
+  "guncelleme": "2026-11-30T05:31:29+00:00"
  },
  "1675873": {
   "ad": "Naft Bandar Abbas",
@@ -441779,8 +441779,17 @@
  },
  "582503": {
   "ad": "Al-Rayyan II",
-  "mac": 6,
+  "mac": 7,
   "maclar": [
+   {
+    "at": 0,
+    "ye": 2,
+    "ev": false,
+    "t": "2026-11-26",
+    "rakip": "101903",
+    "fotmob_mac_id": 1000018629,
+    "lig": "Second Division"
+   },
    {
     "at": 2,
     "ye": 1,
@@ -441836,14 +441845,14 @@
     "lig": "Second Division"
    }
   ],
-  "gol_at": 0.8333333333333334,
-  "gol_ye": 2.3333333333333335,
+  "gol_at": 0.7142857142857143,
+  "gol_ye": 2.2857142857142856,
   "ic_at": 1.0,
   "ic_ye": 2.0,
   "ic_n": 4,
-  "dis_at": 0.5,
-  "dis_ye": 3.0,
-  "dis_n": 2,
+  "dis_at": 0.3333333333333333,
+  "dis_ye": 2.6666666666666665,
+  "dis_n": 3,
   "korner": null,
   "korner_n": 0,
   "sari": null,
@@ -441855,9 +441864,9 @@
   "isabetli_sut": null,
   "kaynak": "fotmob",
   "surum": 2,
-  "lig_mac": 6,
+  "lig_mac": 7,
   "hazirlik_dahil": false,
-  "guncelleme": "2026-11-26T15:27:50+00:00"
+  "guncelleme": "2026-11-30T05:31:27+00:00"
  },
  "856682": {
   "ad": "Fužinar",
@@ -445597,5 +445606,132 @@
   "lig_mac": 0,
   "hazirlik_dahil": false,
   "guncelleme": "2026-11-29T05:35:30+00:00"
+ },
+ "582273": {
+  "ad": "Foolad Khuzestan B",
+  "mac": 11,
+  "maclar": [
+   {
+    "at": 2,
+    "ye": 1,
+    "ev": true,
+    "t": "2026-11-23",
+    "rakip": "394620",
+    "fotmob_mac_id": 6533913,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 0,
+    "ye": 0,
+    "ev": false,
+    "t": "2026-11-16",
+    "rakip": "775750",
+    "fotmob_mac_id": 6533907,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 0,
+    "ye": 0,
+    "ev": true,
+    "t": "2026-11-09",
+    "rakip": "1431260",
+    "fotmob_mac_id": 6293266,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 1,
+    "ye": 0,
+    "ev": false,
+    "t": "2026-11-02",
+    "rakip": "1675873",
+    "fotmob_mac_id": 6293259,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 0,
+    "ye": 0,
+    "ev": true,
+    "t": "2026-10-27",
+    "rakip": "676588",
+    "fotmob_mac_id": 6293249,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 1,
+    "ye": 0,
+    "ev": false,
+    "t": "2026-10-19",
+    "rakip": "955322",
+    "fotmob_mac_id": 6293236,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 1,
+    "ye": 1,
+    "ev": true,
+    "t": "2026-10-11",
+    "rakip": "392199",
+    "fotmob_mac_id": 6293229,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 1,
+    "ye": 1,
+    "ev": false,
+    "t": "2026-10-04",
+    "rakip": "490775",
+    "fotmob_mac_id": 6258022,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 2,
+    "ye": 2,
+    "ev": true,
+    "t": "2026-09-27",
+    "rakip": "1320147",
+    "fotmob_mac_id": 6258014,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 2,
+    "ye": 2,
+    "ev": false,
+    "t": "2026-09-21",
+    "rakip": "1602400",
+    "fotmob_mac_id": 6258006,
+    "lig": "Azadegan League"
+   },
+   {
+    "at": 0,
+    "ye": 1,
+    "ev": true,
+    "t": "2026-09-15",
+    "rakip": "396142",
+    "fotmob_mac_id": 6257999,
+    "lig": "Azadegan League"
+   }
+  ],
+  "gol_at": 0.9090909090909091,
+  "gol_ye": 0.7272727272727273,
+  "ic_at": 0.8333333333333334,
+  "ic_ye": 0.8333333333333334,
+  "ic_n": 6,
+  "dis_at": 1.0,
+  "dis_ye": 0.6,
+  "dis_n": 5,
+  "korner": null,
+  "korner_n": 0,
+  "sari": null,
+  "kirmizi": 0.0,
+  "kart_n": 0,
+  "xg": null,
+  "xg_yenilen": null,
+  "topla_oynama": null,
+  "isabetli_sut": null,
+  "kaynak": "fotmob",
+  "surum": 2,
+  "lig_mac": 11,
+  "hazirlik_dahil": false,
+  "guncelleme": "2026-11-30T05:31:27+00:00"
  }
 }
